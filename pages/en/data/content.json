@@ -1,0 +1,631 @@
+{
+  "site": {
+    "title": "Blockchain Week in Busan 2025",
+    "description": "블록체인 위크 인 부산 2025",
+    "keywords": [
+      "블록체인",
+      "위크 인 부산",
+      "2025"
+    ]
+  },
+  "sections": {
+    "about": {
+      "visible": true,
+      "title": "About"
+    },
+    "hosts": {
+      "visible": true,
+      "title": "주최/주관/후원"
+    },
+    "organization": {
+      "visible": true,
+      "title": "12311"
+    },
+    "sponsor": {
+      "visible": true,
+      "title": "Sponsor"
+    },
+    "speakers": {
+      "visible": true,
+      "title": "Speakers"
+    },
+    "program": {
+      "visible": true,
+      "title": "Program"
+    }
+  },
+  "hero": {
+    "slides": [
+      "assets/images/1764614096519_sample_images_02.png",
+      "assets/images/1764614098427_sample_images_04.png",
+      "assets/images/1764614100393_sample_images_06.png",
+      "assets/images/1764614104320_sample_images_08.png"
+    ],
+    "logo": "assets/images/1764609840890_logo.png",
+    "subtitle": "Blockchain Week in Busan 2025  영어",
+    "title": "블록체인 위크 인 부산 2025",
+    "slogan": "From Innovation\nTo the World",
+    "date": "2025.12.22",
+    "venue": "시그니엘 부산 4F 그랜드볼룸홀 ",
+    "social": {
+      "instagram": "#",
+      "twitter": "#",
+      "youtube": "#"
+    },
+    "sns": {
+      "instagram": "",
+      "x": "",
+      "youtube": ""
+    }
+  },
+  "links": [
+    {
+      "id": "link1",
+      "text": "현장 사진",
+      "url": "pages/photo_kr/"
+    },
+    {
+      "id": "link2",
+      "text": "언론보도",
+      "url": "pages/media_kr/"
+    }
+  ],
+  "about": {
+    "sloganSub": "Blockchain Week in Busan 2025",
+    "sloganMain": "블록체인 위크 인 부산 2025",
+    "paragraphs": [
+      "혁신적인 도시가 혁신적인 국가를 만들어내고 혁신적 국가는 전 세계의 미래를 만듭니다.",
+      "**Conference 2025** 컨퍼런스는 이러한 변화를 이끌어낼 혁신적인 아이디어와 전략을 선보이며, 더 나은 미래를 위한 비전을 제시할 것입니다.",
+      "이러한 혁신과 비전을 전 세계에 확산하기 위해 글로벌 파트너들과 각국의 대표 전문가들이 한 자리에 모여 컨퍼런스를 진행합니다.",
+      "문단1"
+    ],
+    "media": {
+      "type": "youtube",
+      "image": "assets/images/1764618563010_sample_images_12.png",
+      "video": "",
+      "youtube": "https://www.youtube.com/watch?v=9K5dZgA7AO8"
+    }
+  },
+  "hosts": {
+    "host": [
+      {
+        "id": "host1",
+        "name": "주최 기관",
+        "logo": "assets/images/1764642103093_sample_images_01.png"
+      },
+      {
+        "id": "id_1764642116105_asgx9xjzr",
+        "name": "123",
+        "logo": "assets/images/1764642132899_sample_images_09.png"
+      },
+      {
+        "id": "id_1764642117531_wipa3ze1e",
+        "name": "44",
+        "logo": "assets/images/1764642135225_sample_images_00.png"
+      }
+    ],
+    "organizer": [
+      {
+        "id": "org1",
+        "name": "주관 기관 1",
+        "logo": "assets/images/1764642105086_sample_images_02.png"
+      },
+      {
+        "id": "org2",
+        "name": "주관 기관 2",
+        "logo": "assets/images/1764642107665_sample_images_03.png"
+      },
+      {
+        "id": "id_1764642119346_050zokzqe",
+        "name": "124",
+        "logo": "assets/images/1764642129658_sample_images_06.png"
+      },
+      {
+        "id": "id_1764642120177_3kb3r1b7h",
+        "name": "999",
+        "logo": "assets/images/1764642128004_sample_images_07.png"
+      }
+    ],
+    "support": [
+      {
+        "id": "sup1",
+        "name": "후원 기관 1",
+        "logo": "assets/images/1764642110425_sample_images_04.png"
+      },
+      {
+        "id": "sup2",
+        "name": "후원 기관 2",
+        "logo": "assets/images/1764642112289_sample_images_05.png"
+      },
+      {
+        "id": "sup3",
+        "name": "후원 기관 3",
+        "logo": "assets/images/1764642114559_sample_images_06.png"
+      },
+      {
+        "id": "id_1764642122591_on5fbdl5l",
+        "name": "1111",
+        "logo": "assets/images/1764642125287_sample_images_12.png"
+      }
+    ]
+  },
+  "organization": {
+    "groups": [
+      {
+        "id": "group1",
+        "title": "조직위원회",
+        "members": [
+          {
+            "id": "member1",
+            "photo": "assets/images/1764643529289__.png",
+            "role": "위원장",
+            "name": "홍길동",
+            "desc": "OO대학교 교수"
+          },
+          {
+            "id": "id_1764643122446_j0z2g3soh",
+            "photo": "assets/images/1764643532269_.jpg",
+            "name": "123",
+            "role": "위원장2",
+            "desc": "123"
+          }
+        ]
+      },
+      {
+        "id": "id_1764643258688_z2ser6d0b",
+        "title": "그룹?",
+        "members": [
+          {
+            "id": "id_1764643269743_pnhe8kmwn",
+            "photo": "assets/images/1764643535481__DSRV.jpg",
+            "name": "123123",
+            "role": "123",
+            "desc": "123"
+          }
+        ]
+      }
+    ]
+  },
+  "sponsor": {
+    "logos": [
+      {
+        "id": "slogo1",
+        "name": "메인 스폰서 1",
+        "logo": "assets/images/1764645506950_sample_images_12.png"
+      },
+      {
+        "id": "slogo2",
+        "name": "메인 스폰서 2",
+        "logo": "assets/images/1764645509706_sample_images_00.png"
+      }
+    ],
+    "members": [
+      {
+        "id": "smember1",
+        "photo": "assets/images/1764645525742_sample_images_04.png",
+        "name": "담당자",
+        "desc": "OO기업 대표"
+      },
+      {
+        "id": "id_1764645684585_35havkx3u",
+        "photo": "assets/images/1764645688657_sample_images_05.png",
+        "name": "???",
+        "desc": "???"
+      }
+    ],
+    "logosTitle": "주최사",
+    "membersTitle": ""
+  },
+  "speakers": [
+    {
+      "id": "speaker1",
+      "photo": "assets/images/speaker1.jpg",
+      "name": "연사 이름",
+      "desc": "소속 및 직책"
+    },
+    {
+      "id": "speaker2",
+      "photo": "assets/images/speaker2.jpg",
+      "name": "연사 이름",
+      "desc": "소속 및 직책"
+    },
+    {
+      "id": "speaker3",
+      "photo": "assets/images/speaker3.jpg",
+      "name": "연사 이름",
+      "desc": "소속 및 직책"
+    },
+    {
+      "id": "speaker4",
+      "photo": "assets/images/speaker4.jpg",
+      "name": "연사 이름",
+      "desc": "소속 및 직책"
+    }
+  ],
+  "program": [
+    {
+      "id": "prog1",
+      "time": "14:00",
+      "type": "발제",
+      "title": "세션 제목",
+      "speakers": [
+        {
+          "name": "발표자 이름",
+          "info": "소속/직책"
+        }
+      ],
+      "highlight": false
+    },
+    {
+      "id": "prog2",
+      "time": "15:00",
+      "type": "패널",
+      "title": "패널 토론 주제",
+      "speakers": [
+        {
+          "name": "패널리스트 1",
+          "info": "소속"
+        },
+        {
+          "name": "패널리스트 2",
+          "info": "소속"
+        }
+      ],
+      "highlight": false
+    },
+    {
+      "id": "prog3",
+      "time": "16:00",
+      "type": "",
+      "title": "특별 세션 제목",
+      "speakers": [
+        {
+          "name": "* 심사위원:",
+          "info": "이름 (소속)"
+        }
+      ],
+      "highlight": true
+    },
+    {
+      "id": "prog4",
+      "time": "17:00",
+      "type": "",
+      "title": "폐회사 안내 및 클로징",
+      "speakers": [],
+      "highlight": true
+    },
+    {
+      "id": "id_1763655342232_w1fm7w3jv",
+      "time": "",
+      "type": "",
+      "title": "",
+      "speakers": [],
+      "highlight": false
+    }
+  ],
+  "footer": {
+    "officeName": "Conference 사무국",
+    "phone": "000-000-0000",
+    "email": "official@conference.com",
+    "address": "서울시 강남구 테헤란로 000 빌딩 0000호",
+    "copyright": "©Conference2025"
+  },
+  "mobileMenu": [
+    {
+      "id": "menu1",
+      "title": "HOME",
+      "subtitle": "BWB2025 HOME",
+      "url": "index.html",
+      "external": false
+    },
+    {
+      "id": "menu2",
+      "title": "BDAN",
+      "subtitle": "BUSAN DIGITAL ASSET NEXUS",
+      "url": "https://b-dan.com/",
+      "external": true
+    },
+    {
+      "id": "menu3",
+      "title": "BWB SUPPORTERS",
+      "subtitle": "BWB2025 SUPPORTERS",
+      "url": "https://www.instagram.com/univ_beyondbusan/",
+      "external": true
+    }
+  ],
+  "media": {
+    "title": "MEDIA",
+    "subtitle": "언론 속 BWB 2024",
+    "logo": "",
+    "featured": [
+      {
+        "id": "featured1",
+        "image": "assets/images/1764614059737_sample_images_09.png",
+        "title": "블록체인 바닷속으로... BWB 개막",
+        "summary": "올해로 4회째를 맞는 '블록체인 위크 인 부산(BWB)'이 28일 부산 해운대구 시그니엘 부산에서 성대한 막을 올린다.",
+        "source": "부산일보",
+        "date": "2024-10-27",
+        "url": "#"
+      }
+    ],
+    "articles": [
+      {
+        "id": "article1",
+        "source": "한국경제",
+        "title": "부산 '디지털금융·블록체인 허브'로 부상",
+        "url": "#"
+      },
+      {
+        "id": "article2",
+        "source": "부산일보",
+        "title": "[BWB 2024] 부산디지털자산거래소, 새 브랜드명 '비단' 공식 출범",
+        "url": "#"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "BWB2025 Gallery",
+    "subtitle": "블록체인 위크 인 부산 2025",
+    "logo": "",
+    "days": [
+      {
+        "id": "day1",
+        "label": "DAY1",
+        "date": "12/22 MON",
+        "slides": [
+          {
+            "id": "slide1-1",
+            "title": "개막식",
+            "photos": [
+              "assets/images/1764612368035_sample_images_00.png",
+              "assets/images/1764612369998_sample_images_01.png",
+              "assets/images/1764612371792_sample_images_02.png",
+              "assets/images/1764612373665_sample_images_03.png"
+            ]
+          },
+          {
+            "id": "id_1764612382702_uez2xz18u",
+            "title": "123",
+            "photos": [
+              "assets/images/1764612388393_sample_images_08.png",
+              "assets/images/1764612390324_sample_images_07.png",
+              "assets/images/1764612392416_sample_images_06.png"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "day2",
+        "label": "DAY2",
+        "date": "12/23 TUE",
+        "slides": [
+          {
+            "id": "slide2-1",
+            "title": "본회의",
+            "photos": [
+              "assets/images/1764612377935_sample_images_10.png",
+              "assets/images/1764612380061_sample_images_11.png",
+              "assets/images/1764612381821_sample_images_12.png"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "id_1764612394438_dnho5d7eh",
+        "label": "DAY3",
+        "date": "12/24",
+        "slides": [
+          {
+            "id": "id_1764612394438_74bis2fvg",
+            "title": "폐막식",
+            "photos": [
+              "assets/images/1764612412504_sample_images_03.png",
+              "assets/images/1764612414461_sample_images_06.png",
+              "assets/images/1764612416717_sample_images_09.png",
+              "assets/images/1764612420077_sample_images_12.png"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "id": "nav1",
+      "text": "About",
+      "href": "#about"
+    },
+    {
+      "id": "nav2",
+      "text": "Organization",
+      "href": "#organization"
+    },
+    {
+      "id": "nav3",
+      "text": "Sponsor",
+      "href": "#sponsor"
+    },
+    {
+      "id": "nav4",
+      "text": "Speakers",
+      "href": "#speakers"
+    },
+    {
+      "id": "nav5",
+      "text": "Program",
+      "href": "#program"
+    }
+  ],
+  "speakersSection": {
+    "title": "Speakers"
+  },
+  "speakerGroups": [
+    {
+      "id": "id_1764646436755_vx1vgafa3",
+      "title": "123",
+      "subtitle": "123",
+      "members": [
+        {
+          "id": "id_1764646453095_1e0bdrv2w",
+          "photo": "assets/images/1764646718693_.jpg",
+          "name": "샘플1",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646454514_4hcv1v3cd",
+          "photo": "assets/images/1764646721174_.jpg",
+          "name": "샘플2",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646455680_njtpmn00t",
+          "photo": "assets/images/1764646723296_.jpg",
+          "name": "샘플3",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646456968_olcfr2n3y",
+          "photo": "assets/images/1764646725247__DSRV.jpg",
+          "name": "샘플4",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646468125_27vtruuqj",
+          "photo": "assets/images/1764646727359__DSRV.jpg",
+          "name": "샘플5",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646469373_939mjvor5",
+          "photo": "assets/images/1764646729713__DSRV.jpg",
+          "name": "샘플6",
+          "desc": "샘플1"
+        }
+      ]
+    },
+    {
+      "id": "id_1764646516347_c1g076dej",
+      "title": "샘플2",
+      "subtitle": "샘플2",
+      "members": [
+        {
+          "id": "id_1764646584298_ut619goy9",
+          "photo": "assets/images/1764646592634_sample_images_11.png",
+          "name": "샘플1",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646585358_at1y1jzkd",
+          "photo": "assets/images/1764646595298_sample_images_10.png",
+          "name": "샘플1",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646586154_iky2fln9l",
+          "photo": "assets/images/1764646597457_sample_images_09.png",
+          "name": "샘플1",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646586868_zqn25ttfa",
+          "photo": "assets/images/1764646599668_sample_images_08.png",
+          "name": "샘플1",
+          "desc": "샘플1"
+        },
+        {
+          "id": "id_1764646587825_fcmwmefoj",
+          "photo": "assets/images/1764646601395_sample_images_07.png",
+          "name": "샘플1",
+          "desc": "샘플1"
+        }
+      ]
+    },
+    {
+      "id": "id_1764651493189_r7qxl7e0w",
+      "type": "spacer"
+    },
+    {
+      "id": "id_1764651494580_n1opwnp99",
+      "type": "group",
+      "title": "ㅎㅇ",
+      "subtitle": "ㅎㅇ",
+      "members": []
+    }
+  ],
+  "programData": {
+    "days": [
+      {
+        "id": "id_1764653601766_e8c3ukh3a",
+        "label": "Day 1asdf",
+        "date": "12/22 MON",
+        "items": [
+          {
+            "id": "id_1764653653031_98dn7nj97",
+            "time": "11:00",
+            "title": "오프닝",
+            "speakers": "김예람 사회자 (前 카카오크러스트 마케팅 총괄) ",
+            "note": "김예람 사회자 (前 카카오크러스트 마케팅 총괄) ",
+            "highlight": true
+          },
+          {
+            "id": "id_1764655464003_z6xj3ls4a",
+            "time": "",
+            "title": "디지털 아일랜드 영도 추진위원회 출범식",
+            "speakers": "**최진호** (대성문 부사장)\n**전주연** (모모스커피 대표)\n**고윤정** (영도문화도시 센터장)\n**김철우** (RTBP 대표)",
+            "note": "",
+            "highlight": false
+          },
+          {
+            "id": "id_1764655652616_iiurmg4os",
+            "time": "",
+            "title": "(대담) 세계최초 분권형거래소",
+            "speakers": "**임종인** (대통령비서실 사이버특별보좌관, 고려대학교 정보보호대학원 교수)\n**이중희** (고려대학교 정보보호대학원 교수)\n**심준식** (비온미디어 대표)",
+            "note": "",
+            "highlight": false,
+            "subtitle": "  1. 시장감시 : 거래소의 리스크 매니지먼트"
+          },
+          {
+            "id": "id_1764655955804_c65ot0clb",
+            "time": "12:20",
+            "title": "점심시간",
+            "speakers": "",
+            "note": "",
+            "highlight": "gray"
+          }
+        ]
+      },
+      {
+        "id": "id_1764653778797_mvdjuvdor",
+        "label": "Day 2",
+        "date": "12/23 THU",
+        "items": [
+          {
+            "id": "id_1764657275393_dqgqrponc",
+            "time": "13:00",
+            "title": "Busan Blockchain Alliance (BBA) Demo Day Pitch Session 및 시상식",
+            "speakers": "",
+            "note": "",
+            "highlight": "red"
+          }
+        ]
+      }
+    ],
+    "title": "Blockchain Week in Busan 2025",
+    "venue": "시그니엘 부산 4F 그랜드볼룸홀",
+    "notice": "행사 내용과 연사는 현장 상황에 따라 달라질 수 있습니다.",
+    "category": ""
+  },
+  "seo": {
+    "title": "Blockchain Week in Busan 2025",
+    "description": "설명",
+    "keywords": "",
+    "ogImage": "",
+    "url": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogType": "website",
+    "lang": "ko",
+    "favicon": "",
+    "gaId": ""
+  }
+}
